@@ -1,0 +1,14 @@
+{
+  "name": "designai",
+  "version": "1.0.0",
+  "description": "AID Framework toolkit for AI interaction design. Structure prompts, audit AI interactions, generate system prompts, and create wireframes using the Intent-Directives-Artifacts framework.",
+  "author": {
+    "name": "Mayur",
+    "url": "https://designai.dev"
+  },
+  "homepage": "https://designai.dev",
+  "repository": "https://github.com/mayurbhimjiyani/designai",
+  "license": "MIT",
+  "keywords": ["hci", "ai-design", "interaction-design", "ux", "aid-framework", "intent", "directives", "artifacts", "prompt-engineering", "wireframes"],
+  "skills": "./skills/"
+}

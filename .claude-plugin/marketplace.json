@@ -1,0 +1,28 @@
+{
+  "name": "designai-marketplace",
+  "owner": {
+    "name": "Mayur",
+    "email": "mayur@designai.dev"
+  },
+  "metadata": {
+    "description": "AID Framework — The design language for human-AI interaction",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "designai",
+      "source": ".",
+      "description": "AID Framework toolkit: structure prompts, audit AI interactions, generate system prompts, and create wireframes. 3 atoms. 19 primitives. 8 rules.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mayur"
+      },
+      "homepage": "https://designai.dev",
+      "repository": "https://github.com/mayurbhimjiyani/designai",
+      "license": "MIT",
+      "keywords": ["hci", "ai-design", "interaction-design", "ux", "prompt-engineering", "wireframes"],
+      "category": "productivity",
+      "tags": ["design-framework", "ai-ux", "intent-modeling", "wireframes"]
+    }
+  ]
+}
